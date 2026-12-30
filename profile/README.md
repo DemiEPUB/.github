@@ -5,7 +5,7 @@ Sebuah proyek tool EPUB teringan. berfokus demi menjadi tool generator EPUB terb
 ---
 
 ## Tentang Demi
-Demi adalah sebuah proyek open source tool untuk membuat EPUB dengan mudah tanpa skill programming/CLI yang setara programmer profesional.
+Demi adalah tool open-source untuk membuat EPUB dengan mudah, ringan, dan tanpa perlu kemampuan programming/CLI tingkat lanjut.
 
 Menggunakan basis Node.js, proyek ini akan membuat
 - [ ] **DemiBase**: Sebuah *"kernel"* berbasis JavaScript untuk mengontrol pembuatan EPUB
@@ -14,7 +14,7 @@ Menggunakan basis Node.js, proyek ini akan membuat
 - [ ] **DemiEngine**: Engine khusus Demi untuk penggunaan di server Node.js
 - [ ] **DemiStudio**: Web App berbasis DemiEngine untuk pengguna awam di web.
 
-didirikan pada 29 Desember 2026.
+> Didirikan pada 29 Desember 2026.
 
 ---
 
@@ -36,5 +36,5 @@ Proyek ini dilisensikan dibawah [Apache 2.0](https://github.com/DemiEPUB/DemiBas
 
 <p align="center">
   <strong>Demi menjadi tool generator EPUB terbaik</strong><br>
-  <a href="https://github.com/Demi">github.com/DemiEPUB</a>
+  <a href="https://github.com/DemiEPUB">github.com/DemiEPUB</a>
 </p>
