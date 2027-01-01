@@ -1,10 +1,10 @@
-<img src="../branding/logos/webp/demi-logo-backgrounded-pink-lavender.webp" alt="Demi Logo" width="100%"/>
+<img src="https://github.com/DemiEPUB/.github/blob/main/branding/logos/webp/demi-logo-backgrounded-pink-lavender.webp" alt="Demi Logo" width="100%"/>
 
 A lightweight EPUB tool project, focused on becoming the best EPUB generator tool.
 
 ---
 
-[Lihat dokumen ini dalam bahasa Indonesia](README.id.md)
+[Lihat dokumen ini dalam bahasa Indonesia](https://github.com/DemiEPUB/.github/blob/main/README.id.md)
 
 ---
 
